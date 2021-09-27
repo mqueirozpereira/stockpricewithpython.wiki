@@ -2,7 +2,7 @@ Problemas de aprendizagem supervisionados são classificados em problemas de “
 
 Iremos abordar os principais modelos:
 * [K-Neares Neighbors e Linear Models](https://github.com/mqueirozpereira/stockpricewithpython/wiki/K-Neares-Neighbors-e-Lienar-Models)
-* Naive Bayes Classifiers
+* [Naive Bayes Classifiers](https://github.com/mqueirozpereira/stockpricewithpython/wiki/Naive-Bayes-Classifiers)
 * Decision Tree e Ensembles of Decisions Trees
 * Support Vector Machines
 * Neural Neworks
