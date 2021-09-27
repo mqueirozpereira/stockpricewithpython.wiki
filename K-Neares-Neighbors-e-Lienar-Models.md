@@ -31,8 +31,8 @@ Outras medidas populares de distância incluem:
 [KNN - Notebook](https://www.kaggle.com/adityapatil673/classification-traits-of-a-poisonous-mushroom/notebook)
 
 fontes: 
-https://inferir.com.br/artigos/algoritimo-knn-para-classificacao/
-https://portaldatascience.com/o-algoritmo-k-nearest-neighbors-knn-em-machine-learning/
+* https://inferir.com.br/artigos/algoritimo-knn-para-classificacao/
+* https://portaldatascience.com/o-algoritmo-k-nearest-neighbors-knn-em-machine-learning/
 
 ## Linear Models
 Algoritmo supervisionado de machine learning usado para estimar o valor de algo baseado em uma série de outros dados históricos, portanto olhando para o passado você pode “prever” o futuro.
