@@ -1,1 +1,3 @@
 Problemas de aprendizagem supervisionados são classificados em problemas de “regressão” e “classificação”. Em um problema de regressão, estamos tentando prever os resultados em uma saída contínua, o que significa que estamos a tentando mapear variáveis ​​de entrada para alguma função contínua. Em um problema de classificação, estamos tentando prever os resultados em uma saída discreta. Em outras palavras, estamos tentando mapear variáveis ​​de entrada em categorias distintas.
+
+<iframe src="https://www.kaggle.com/embed/jmataya/k-nearest-neighbors-classifier?kernelSessionId=1287002" height="800" style="margin: 0 auto; width: 100%; max-width: 950px;" frameborder="0" scrolling="auto" title="k-Nearest Neighbors Classifier"></iframe>
