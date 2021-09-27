@@ -5,5 +5,5 @@ Ramo do Machine Learning que aprende com dados de teste que não foram rotulados
 * Agglomerative Clustering
 * DBSCAN
 * Deep Learning
-* * Redes Neurais Profundas
-* * Processamento de Linguagem Natural
+  * Redes Neurais Profundas
+  * Processamento de Linguagem Natural
