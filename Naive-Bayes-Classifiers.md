@@ -1,11 +1,14 @@
+### O que é?
 O algoritmo “Naive Bayes” é um classificador probabilístico muito utilizado em machine learning. Baseado no “Teorema de Bayes”, o modelo foi criado por um matemático inglês, e também ministro presibiteriano, chamado Thomas Bayes (1701 – 1761) para tentar provar a existência de Deus.
 
 Hoje é também utilizado na área de Aprendizado de Máquina (Machine Learning) para categorizar textos com base na frequência das palavras usadas.
 
+### Possibilidades e áreas de Aplicação
 Entre as possibilidades de aplicações está a classificação de um e-mail como SPAM ou Não-SPAM e a identificação de um assunto com base em seu conteúdo.
 
 Ele recebe o nome de “naive” (ingênuo) porque desconsidera a correlação entre as variáveis (features). Ou seja, se determinada fruta é rotulada como “Limão”, caso ela também seja descrita como “Verde” e “Redonda”, o algoritmo não vai levar em consideração a correlação entre esses fatores. Isso porque trata cada um de forma independente.
 
+### Exemplo
 Determinando probabilidades
 Para entender um pouco melhor como funciona o classificador, vamos a um exemplo rápido:
 
@@ -43,7 +46,7 @@ P(doença|positivo) = 0,18/(0,18+0,24) = 0,4285
 P(não doença|positivo) = 0,24/(0,18+0,24) = 0,5714
 0,4285 + 0,5714 = 0,9999.. ou aproximadamente 1.
 
-
+### Notebook
 [Exemplo de Notebook](https://colab.research.google.com/github/jakevdp/PythonDataScienceHandbook/blob/master/notebooks/05.05-Naive-Bayes.ipynb)
 
 
