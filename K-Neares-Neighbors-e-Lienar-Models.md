@@ -28,7 +28,7 @@ Outras medidas populares de distância incluem:
 * Distância Minkowski: Generalização da distância Euclidiana e Manhattan
 
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/10/Iris_Flowers_Clustering_kMeans.svg)
+![](https://miro.medium.com/max/638/0*rrzG3LyOnAvOepbJ.png)
 
 ### Exemplo de aplicação
 [KNN - Notebook](https://www.kaggle.com/adityapatil673/classification-traits-of-a-poisonous-mushroom/notebook)
