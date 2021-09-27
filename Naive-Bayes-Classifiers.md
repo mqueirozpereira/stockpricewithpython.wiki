@@ -1,4 +1,10 @@
-Determinada fruta é considerada uma “Maçã” se ela for “Vermelha”, “Redonda” e possui “aproximadamente 10cm de diâmetro”, o algoritmo não vai levar em consideração a correlação entre esses fatores, tratando cada um de forma independente.
+O algoritmo “Naive Bayes” é um classificador probabilístico muito utilizado em machine learning. Baseado no “Teorema de Bayes”, o modelo foi criado por um matemático inglês, e também ministro presibiteriano, chamado Thomas Bayes (1701 – 1761) para tentar provar a existência de Deus.
+
+Hoje é também utilizado na área de Aprendizado de Máquina (Machine Learning) para categorizar textos com base na frequência das palavras usadas.
+
+Entre as possibilidades de aplicações está a classificação de um e-mail como SPAM ou Não-SPAM e a identificação de um assunto com base em seu conteúdo.
+
+Ele recebe o nome de “naive” (ingênuo) porque desconsidera a correlação entre as variáveis (features). Ou seja, se determinada fruta é rotulada como “Limão”, caso ela também seja descrita como “Verde” e “Redonda”, o algoritmo não vai levar em consideração a correlação entre esses fatores. Isso porque trata cada um de forma independente.
 
 Determinando probabilidades
 Para entender um pouco melhor como funciona o classificador, vamos a um exemplo rápido:
@@ -42,6 +48,7 @@ P(não doença|positivo) = 0,24/(0,18+0,24) = 0,5714
 
 
 Fontes: 
+* https://www.datageeks.com.br/naive-bayes/
 * https://www.organicadigital.com/blog/algoritmo-de-classificacao-naive-bayes/
 * https://jakevdp.github.io/PythonDataScienceHandbook/05.05-naive-bayes.html
 
