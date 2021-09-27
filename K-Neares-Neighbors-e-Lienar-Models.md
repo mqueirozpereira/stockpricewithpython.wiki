@@ -27,6 +27,9 @@ Outras medidas populares de distância incluem:
 * Manhattan Distance: Calcula a distância entre vetores reais usando a soma de sua diferença absoluta. Também chamado de City Block Distance
 * Distância Minkowski: Generalização da distância Euclidiana e Manhattan
 
+
+![](https://upload.wikimedia.org/wikipedia/commons/1/10/Iris_Flowers_Clustering_kMeans.svg)
+
 ### Exemplo de aplicação
 [KNN - Notebook](https://www.kaggle.com/adityapatil673/classification-traits-of-a-poisonous-mushroom/notebook)
 
