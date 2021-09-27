@@ -17,3 +17,8 @@ Existem 2 tipos de regressão linear: simples e a múltipla.
 Esse tipo de algoritmo é aplicado quando há uma boa correlação linear (positiva ou negativa) entre os dados, ou seja, quando o relacionamento ou associação entre os dados pode ser definido com uma reta.
 
 ![Modelo Matemático](https://miro.medium.com/max/1400/0*E-6Yud1vgsM6pV6u)
+
+
+Exemplo de aplicação
+
+[Notebook Regressão Linear](https://github.com/lauraDamacenoAlmeida/Enem_2016/blob/master/enem2016.ipynb)
