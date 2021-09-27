@@ -1,3 +1,4 @@
+## K-Neares Neighbors
 KNN(K — Nearest Neighbors) é um dos muitos algoritmos ( de aprendizagem supervisionada ) usado no campo de data mining e machine learning, ele é um classificador onde o aprendizado é baseado “no quão similar” é um dado (um vetor) do outro. O treinamento é formado por vetores de n dimensões.
 
 Como ele funciona?
@@ -6,8 +7,8 @@ Como ele funciona?
 * imagens de bolinhas amarelas
 * Uma imagem de uma bolinha que você não sabe se é roxa ou amarela, mas tem todos os dados sobre ela.
 
-Regressão Linear
-Regressão linear é um algoritmo supervisionado de machine learning usado para estimar o valor de algo baseado em uma série de outros dados históricos, portanto olhando para o passado você pode “prever” o futuro.
+## Linear Models
+Algoritmo supervisionado de machine learning usado para estimar o valor de algo baseado em uma série de outros dados históricos, portanto olhando para o passado você pode “prever” o futuro.
 Existem 2 tipos de regressão linear: simples e a múltipla.
 * Regressão linear simples : refere-se quando temos somente uma variável independente (X) para fazermos a predição.
 * Regressão linear múltipla: refere-se a várias variáveis independentes (X)usadas para fazer a predição.
