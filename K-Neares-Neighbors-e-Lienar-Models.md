@@ -10,10 +10,29 @@ KNN(K — Nearest Neighbors) é um dos muitos algoritmos ( de aprendizagem super
 ### Classes de Problemas e Vantagens e Desvantagens
 O algoritmo KNN em geral obtém melhores resultados em uma baixa volumetria de dados. Caso tenha um aumento significativo de features no seu modelo, será necessária uma realimentação do seu modelo também em registros, ou seja, quanto mais colunas tivermos mais dados serão necessários, mas muito cuidado overfiting ocorrem quando estamos em uma matriz esparsa. Lembra que comentamos que a base deste modelo são medidas de distância? Então, em algoritmos que se baseiam em distância para classificar ou predizer valores será necessário um cuidado muito grande quando a escalabilidade de seus dados, ou seja, se tiver uma coluna com valores variando entre 1000 e 1000000 e outra coluna no mesmo dataset que tenha seu espaço entre 0 e 10, as distâncias destes será muito grande, gerando um resultado impreciso/incorreto. Para este tipo de algoritmo, indicamos a realização de um pré processo chamando redução de dimensionalidade (Dimensionality reduction), o mais conhecido é o PCA (Principal Component Analysis), que na forma mais simples irá alocar a representatividade dos valores das colunas entre um mesmo range, por exemplo entre 0 e 1. Lembrando que os números são infinitos dentro de suas escalas, permitindo assim esta representação dentro de um mesmo plano, desta forma obteremos resultados mais precisos e mais seguros, quando utilizarmos algoritmos que se baseiam em medidas de distância.
 
+### Fazendo previsões com o KNN
+A KNN faz previsões usando o conjunto de dados de treinamento diretamente.
+
+As previsões são feitas para uma nova instância (x) pesquisando todo o conjunto de treinamento para as K instâncias mais semelhantes (os vizinhos) e resumindo a variável de saída para essas instâncias de K. Para a regressão, essa pode ser a variável de saída média; na classificação, esse pode ser o valor de classe do modo (ou mais comum).
+
+Para determinar quais das instâncias do K no conjunto de dados de treinamento são mais semelhantes a uma nova entrada, uma medida de distância é usada. Para variáveis ​​de entrada de valor real, a medida de distância mais popular é a distância euclidiana .
+
+A distância euclidiana é calculada como a raiz quadrada da soma das diferenças quadráticas entre um novo ponto (x) e um ponto existente (xi) em todos os atributos de entrada j.
+
+_**Distância Euclidiana (x, xi) = sqrt (soma ((xj – xij) ^ 2))**_
+
+Outras medidas populares de distância incluem:
+
+* Distância de Hamming: Calcula a distância entre os vetores binários
+* Manhattan Distance: Calcula a distância entre vetores reais usando a soma de sua diferença absoluta. Também chamado de City Block Distance
+* Distância Minkowski: Generalização da distância Euclidiana e Manhattan
+
 ### Exemplo de aplicação
 [KNN - Notebook](https://www.kaggle.com/adityapatil673/classification-traits-of-a-poisonous-mushroom/notebook)
 
-fonte: https://inferir.com.br/artigos/algoritimo-knn-para-classificacao/
+fontes: 
+https://inferir.com.br/artigos/algoritimo-knn-para-classificacao/
+https://portaldatascience.com/o-algoritmo-k-nearest-neighbors-knn-em-machine-learning/
 
 ## Linear Models
 Algoritmo supervisionado de machine learning usado para estimar o valor de algo baseado em uma série de outros dados históricos, portanto olhando para o passado você pode “prever” o futuro.
