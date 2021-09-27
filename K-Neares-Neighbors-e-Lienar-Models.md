@@ -43,6 +43,18 @@ Existem 2 tipos de regressão linear: simples e a múltipla.
 ### Quando aplicar?
 Esse tipo de algoritmo é aplicado quando há uma boa correlação linear (positiva ou negativa) entre os dados, ou seja, quando o relacionamento ou associação entre os dados pode ser definido com uma reta.
 
+**Mas o que é correlação?**
+É uma medida estatística utilizada para calcular a associação entre os pontos.
+Correlação Linear de Pearson: mede a correlação linear entre a nuvem de pontos. O resultado varia entre -1 e 1:
+-1: Correlação linear perfeita negativa
+1: Correlação linear perfeita positiva
+0: Não tem correlação linear
+
+![](https://miro.medium.com/max/700/1*7hpPonf1E0rUJ6xETLySKQ.png)
+
+
+### Modelo Matemático
+
 ![Modelo Matemático](https://miro.medium.com/max/1400/0*E-6Yud1vgsM6pV6u)
 
 
