@@ -14,7 +14,7 @@ Por último, os modelos de variáveis ​​latentes são comumente usados ​�
 O aprendizado de máquina não supervisionado descobre padrões previamente desconhecidos em dados. Como você não sabe quais devem ser os resultados, ainda não há como determinar a precisão deles, tornando o aprendizado de máquina supervisionado mais aplicável aos problemas do mundo real, atualmente.
 
 Exemplos de Algoritmos de Aprendizado Não Supervisionado
-* PCA e AutoEncoder (Redução de Dimensionalidade)
+* [PCA e AutoEncoder (Redução de Dimensionalidade)](https://github.com/mqueirozpereira/stockpricewithpython/wiki/PCA-e-AutoEncoder)
 * K-Means Clustering
 * Agglomerative Clustering
 * DBSCAN
