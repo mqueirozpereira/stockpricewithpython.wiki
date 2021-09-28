@@ -3,10 +3,10 @@
 PCA é um dos algoritmos de redução dimensionalidade muito popular e funciona encontrando os eixos que respondem pela grande quantidade de variância nos dados que são ortogonais entre si.
 
 ### Como ele funciona
-	o eixo i^th é chamado de componente principal e possui algumas etapas que são:
-	Padronização de dados;
-	obter vetores próprios e os valores próprios da matriz de covariância ou matriz de correlação, ou ainda executar a decomposição de valores singulares com:
-	A = 〖USV〗^H, em que, se temos uma matriz 1D que contém os valores singulares de A,U e V^H são unitários, a maioria das implementações de PCA executa SVD para melhorar a eficiência computacional
+o eixo i^th é chamado de componente principal e possui algumas etapas que são:
+Padronização de dados;
+obter vetores próprios e os valores próprios da matriz de covariância ou matriz de correlação, ou ainda executar a decomposição de valores singulares com:
+A = 〖USV〗^H, em que, se temos uma matriz 1D que contém os valores singulares de A,U e V^H são unitários, a maioria das implementações de PCA executa SVD para melhorar a eficiência computacional
 
 ## AutoRender
 ### O que é?
