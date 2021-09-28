@@ -9,7 +9,7 @@ Iremos abordar os principais modelos:
 * [K-Neares Neighbors e Linear Models](https://github.com/mqueirozpereira/stockpricewithpython/wiki/K-Neares-Neighbors-e-Lienar-Models)
 * [Naive Bayes Classifiers](https://github.com/mqueirozpereira/stockpricewithpython/wiki/Naive-Bayes-Classifiers)
 * [Decision Tree e Ensembles of Decisions Trees](https://github.com/mqueirozpereira/stockpricewithpython/wiki/Decision-Tree-e-Ensembles-of-Decisions-Trees)
-* Support Vector Machines
+* [Support Vector Machines](https://github.com/mqueirozpereira/stockpricewithpython/wiki/Support-Vector-Machines)
 * Neural Neworks
 
 
