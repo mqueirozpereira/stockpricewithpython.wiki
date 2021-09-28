@@ -15,7 +15,7 @@ O aprendizado de máquina não supervisionado descobre padrões previamente desc
 
 Exemplos de Algoritmos de Aprendizado Não Supervisionado
 * [PCA e AutoEncoder (Redução de Dimensionalidade)](https://github.com/mqueirozpereira/stockpricewithpython/wiki/PCA-e-AutoEncoder)
-* K-Means Clustering
+* [K-Means Clustering](https://github.com/mqueirozpereira/stockpricewithpython/wiki/K-Means-Clustering)
 * Agglomerative Clustering
 * DBSCAN
 * Deep Learning
