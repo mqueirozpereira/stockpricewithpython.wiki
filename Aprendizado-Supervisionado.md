@@ -10,7 +10,7 @@ Iremos abordar os principais modelos:
 * [Naive Bayes Classifiers](https://github.com/mqueirozpereira/stockpricewithpython/wiki/Naive-Bayes-Classifiers)
 * [Decision Tree e Ensembles of Decisions Trees](https://github.com/mqueirozpereira/stockpricewithpython/wiki/Decision-Tree-e-Ensembles-of-Decisions-Trees)
 * [Support Vector Machines](https://github.com/mqueirozpereira/stockpricewithpython/wiki/Support-Vector-Machines)
-* Neural Neworks
+* [Neural Network](https://github.com/mqueirozpereira/stockpricewithpython/wiki/Neural-Neworks)
 
 
 Fontes:
